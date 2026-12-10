@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Rhima
 
-# Run and deploy your AI Studio app
+> *A private, offline-first personal recordkeeping application for managing possessions, money, borrowing, lending, and documents.*
 
-This contains everything you need to run your app locally.
+Rhima helps you keep track of the things that matter in everyday life—what you own, what you've lent or borrowed, who it's with, and your personal financial records—all stored locally with optional PIN protection.
 
-View your app in AI Studio: https://ai.studio/apps/8596e05e-972e-468c-a642-d8f8eb4a73c0
+---
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- **Dashboard & Quick Actions** — See a summary of your records at a glance and add new entries quickly from the central action sheet.
+- **Money & Payment Records** — Log income, expenses, and payment records to stay on top of personal finances.
+- **Inventory & Possessions** — Catalog personal items, track details, and adjust quantities over time.
+- **Borrow & Lend Tracking** — Record items or money borrowed from or lent to others, and mark them as returned when settled.
+- **People Directory** — Organize contacts linked to your lending, borrowing, and financial records.
+- **Documents** — Upload, store, and browse personal documents alongside your records.
+- **Calendar & Reports** — View upcoming due dates and activity on a calendar, and review summary reports.
+- **Global Search & PIN Lock** — Find any record across categories with universal search, and secure the app behind a local PIN lock.
+- **Offline-First & Mobile Ready** — Designed for private local use on web and Android via Capacitor.
 
+---
+
+## Tech Stack
+
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS
+- **UI & Motion:** Lucide React, Motion, Canvas Confetti
+- **Mobile:** Capacitor (Android)
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+ recommended)
+- npm
+
+### Run Locally
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. *(Optional)* Copy `.env.example` to `.env.local` if you need custom environment variables:
+   ```bash
+   cp .env.example .env.local
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+### Build & Android Sync
+
+```bash
+npm run build
+npx cap sync android
+```
