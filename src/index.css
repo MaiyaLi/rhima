@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-forest: #456B57;
+  --color-forest-hover: #385746;
+  --color-forest-light: #5A836D;
+  --color-warm-cream: #F5F4EC;
+  --color-warm-surface: #FCFBF7;
+  --color-soft-sage: #DCE8D9;
+  --color-eucalyptus: #A8BDA5;
+  --color-deep-green: #303B33;
+  --color-dark-bg: #211E27;
+  --color-dark-surface: #302A37;
+  --color-dark-surface-raised: #3B3444;
+  --color-dark-border: #443B4E;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-body);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+input, textarea, select {
+  user-select: text;
+}
+
+/* Custom scrollbar for mobile feel */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(69, 107, 87, 0.2);
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(168, 189, 165, 0.2);
+}
+
+/* Safe area padding for mobile notch and home bar */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0.5rem);
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Rhima - Personal Recordkeeping",
+  "description": "Private, offline-first personal recordkeeping application to manage possessions, money, borrowing, lending, and documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
