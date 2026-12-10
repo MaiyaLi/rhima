@@ -20,6 +20,12 @@ Rhima helps you keep track of the things that matter in everyday life—what you
 - **Global Search & PIN Lock** — Find any record across categories with universal search, and secure the app behind a local PIN lock.
 - **Offline-First & Mobile Ready** — Designed for private local use on web and Android via Capacitor.
 
+### Screenshots
+
+| Dashboard | Money | Inventory | Records Hub |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" alt="Rhima Dashboard" width="190" /> | <img src="docs/screenshots/money.png" alt="Rhima Money" width="190" /> | <img src="docs/screenshots/inventory.png" alt="Rhima Inventory" width="190" /> | <img src="docs/screenshots/records.png" alt="Rhima Records Hub" width="190" /> |
+
 ### Brand & Mobile Assets
 
 | App Symbol | Android Launcher | Android Splash |
