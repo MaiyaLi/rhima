@@ -1,6 +1,8 @@
-# Rhima
-
-> *A private, offline-first personal recordkeeping application for managing possessions, money, borrowing, lending, and documents.*
+<div align="center">
+  <img src="public/assets/rhima_symbol_transparent.png" alt="Rhima" width="140" />
+  <h1>Rhima</h1>
+  <p><em>A private, offline-first personal recordkeeping application for managing possessions, money, borrowing, lending, and documents.</em></p>
+</div>
 
 Rhima helps you keep track of the things that matter in everyday life—what you own, what you've lent or borrowed, who it's with, and your personal financial records—all stored locally with optional PIN protection.
 
@@ -17,6 +19,12 @@ Rhima helps you keep track of the things that matter in everyday life—what you
 - **Calendar & Reports** — View upcoming due dates and activity on a calendar, and review summary reports.
 - **Global Search & PIN Lock** — Find any record across categories with universal search, and secure the app behind a local PIN lock.
 - **Offline-First & Mobile Ready** — Designed for private local use on web and Android via Capacitor.
+
+### Brand & Mobile Assets
+
+| App Symbol | Android Launcher | Android Splash |
+| :---: | :---: | :---: |
+| <img src="public/assets/rhima_symbol_clean.png" alt="Rhima Symbol" width="96" /> | <img src="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Rhima Android Icon" width="96" /> | <img src="android/app/src/main/res/drawable/splash.png" alt="Rhima Splash" width="160" /> |
 
 ---
 
